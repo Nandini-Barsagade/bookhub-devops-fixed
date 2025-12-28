@@ -1,0 +1,5 @@
+com\bookhub\model\Book.class
+com\bookhub\repository\BookRepository.class
+com\bookhub\service\BookService.class
+com\bookhub\BookhubApplication.class
+com\bookhub\controller\BookController.class
